@@ -10,15 +10,29 @@ Looking for a **Regain alternative**? RISEN Focus gives you app blocking, a pomo
 
 **[Download the latest RISEN Focus APK from Releases](https://github.com/vstudy570-dot/risen-focus-app/releases)**
 
-Free download · 7-day free premium trial · Then only ₹20/month
+Free download · 7-day free premium trial · Then only ₹20/month (Rs 20/month)
+
+This is not uploaded on Play Store because no budget 😂
+
+Fully safe and secure.
 
 ## 📱 Screenshots
 
-| Stop Reels, Start Focus | Strict Lock | Calls & WhatsApp Allowed |
-|---|---|---|
-| ![Stop reels focus app](screenshots/01-stop-reels-focus.png) | ![Strict Lock app blocker](screenshots/02-strict-lock.png) | ![Calls and WhatsApp stay allowed](screenshots/03-calls-whatsapp.png) |
-| **Focus Stats** | **Easy Setup** | **7 Days Free** |
-| ![Focus stats and streak](screenshots/04-focus-stats.png) | ![Easy setup focus timer](screenshots/05-easy-setup.png) | ![7 days free then Rs 20 per month](screenshots/06-free-trial.png) |
+<p align="center">
+  <img src="screenshots/00-first-page-real.png" width="220" alt="RISEN Focus first page">
+  <img src="screenshots/01-home-real.png" width="220" alt="RISEN Focus home">
+  <img src="screenshots/02-features-real.png" width="220" alt="RISEN Focus features">
+</p>
+
+<p align="center">
+  <img src="screenshots/03-timer-real.png" width="220" alt="RISEN Focus study timer">
+  <img src="screenshots/04-strict-real.png" width="220" alt="RISEN Focus Strict Lock">
+  <img src="screenshots/05-blocks-real.png" width="220" alt="RISEN Focus app blocks">
+</p>
+
+<p align="center">
+  <img src="screenshots/06-break-real.png" width="220" alt="RISEN Focus break">
+</p>
 
 ## ✨ Features
 
@@ -41,7 +55,7 @@ Students preparing for exams · People addicted to reels and scrolling · Busine
 
 - **Free** to download and use
 - **7-day free premium trial**
-- Premium only **₹20/month** after trial
+- Premium only **₹20/month** (Rs 20/month) after trial
 
 ## 🔒 Privacy
 
